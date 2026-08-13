@@ -1,0 +1,24 @@
+{
+  "name": "shatter_v1_phase4",
+  "version": "1.0.0",
+  "description": "当前版本先稳定 Phase 1–4，并只验证一个来自梅瓶原图的 PatternLayer：前景松树。",
+  "main": "bundle.js",
+  "scripts": {
+    "extract:pine": "node scripts/extract-pine.mjs",
+    "extract:patterns": "node scripts/extract-patterns.mjs",
+    "build": "esbuild main.js --bundle --format=iife --platform=browser --target=es2020 --outfile=bundle.js --minify",
+    "check": "node --check main.js && npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "gsap": "^3.15.0",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "pngjs": "^7.0.0"
+  }
+}

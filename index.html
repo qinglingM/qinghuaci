@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f4f2ed" />
+  <title>摔 · SHATTER</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="app" aria-label="摔 SHATTER 青花瓷互动图鉴">
+    <div class="atmosphere" aria-hidden="true">
+      <div class="wash wash-a"></div>
+      <div class="wash wash-b"></div>
+      <div class="wash wash-c"></div>
+      <div class="paper-grain"></div>
+    </div>
+
+    <header class="brand" aria-label="摔 SHATTER">
+      <div class="brand-zh">摔</div>
+      <div class="brand-en">SHATTER</div>
+    </header>
+
+    <section class="collection" id="collection">
+      <div class="edge-vessel edge-left" aria-hidden="true">
+        <img src="./assets/meiping.png" alt="" draggable="false" />
+      </div>
+      <div class="edge-vessel edge-right" aria-hidden="true">
+        <img src="./assets/meiping.png" alt="" draggable="false" />
+      </div>
+
+      <div class="stage" id="stage" role="group" aria-roledescription="carousel" aria-label="青花瓷器型">
+        <button class="vessel-hit" id="vesselHit" type="button" aria-label="梅瓶，点击摔碎">
+          <div class="vessel-float" id="vesselFloat">
+            <div class="vessel-artboard" id="vesselArtboard">
+              <img class="vessel-image" id="vesselImage" src="./assets/meiping.png" alt="青花山水梅瓶数字重构" draggable="false" />
+
+              <!-- Phase 2: authored crack overlay. The SVG shares the source bottle viewBox so the fracture remains aligned responsively. -->
+            <svg class="crack-overlay" id="crackOverlay" viewBox="0 0 320 564" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <g class="crack-shadow">
+                <path d="M188 94 C185 116 181 137 176 157 C169 184 166 202 160 224" />
+                <path d="M176 157 C196 169 212 181 225 200 C239 219 246 239 254 260" />
+                <path d="M176 157 C157 169 145 182 131 194 C115 208 104 224 96 242" />
+                <path d="M160 224 C171 239 179 252 183 267 C188 285 184 304 178 323" />
+                <path d="M160 224 C143 235 132 248 126 262 C121 275 114 287 105 299" />
+                <path d="M225 200 C226 215 224 227 218 239 C211 253 205 267 204 282" />
+                <path d="M131 194 C125 178 116 164 103 154 C92 145 86 134 82 122" />
+              </g>
+              <g class="crack-highlight">
+                <path d="M188 94 C185 116 181 137 176 157 C169 184 166 202 160 224" />
+                <path d="M176 157 C196 169 212 181 225 200 C239 219 246 239 254 260" />
+                <path d="M176 157 C157 169 145 182 131 194 C115 208 104 224 96 242" />
+                <path d="M160 224 C171 239 179 252 183 267 C188 285 184 304 178 323" />
+                <path d="M160 224 C143 235 132 248 126 262 C121 275 114 287 105 299" />
+                <path d="M225 200 C226 215 224 227 218 239 C211 253 205 267 204 282" />
+                <path d="M131 194 C125 178 116 164 103 154 C92 145 86 134 82 122" />
+              </g>
+            </svg>
+
+            <div class="micro-shards" id="microShards" aria-hidden="true">
+              <i class="micro-shard shard-a"></i>
+              <i class="micro-shard shard-b"></i>
+              <i class="micro-shard shard-c"></i>
+              <i class="micro-shard shard-d"></i>
+              <i class="micro-shard shard-e"></i>
+              <i class="micro-shard shard-f"></i>
+            </div>
+
+              <!-- Phase 3: the complete bottle is cut into authored 2.5D shards. -->
+              <div class="shatter-layer" id="shatterLayer" aria-hidden="true">
+                <div class="porcelain-shard shard-01" style="--clip: polygon(69.23% 10.16%, 80.96% 11.25%, 87.18% 0.00%, 65.83% 0.00%); --tx:125.8px; --ty:-53.2px; --tz:-40.0px; --rx:5.51deg; --ry:2.79deg; --rz:6.59deg; --ss:1.053; --delay:0.104s; --dur:1.134s; --blur:0.00px; --final-opacity:0.926;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-02" style="--clip: polygon(53.06% 11.14%, 68.85% 10.29%, 69.23% 10.16%, 65.83% 0.00%, 50.86% 0.00%); --tx:74.9px; --ty:-83.2px; --tz:70.0px; --rx:5.92deg; --ry:7.20deg; --rz:13.96deg; --ss:1.051; --delay:0.153s; --dur:0.995s; --blur:0.00px; --final-opacity:0.907;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-03" style="--clip: polygon(37.31% 13.07%, 39.72% 14.20%, 47.84% 14.02%, 53.06% 11.14%, 50.86% 0.00%, 32.66% 0.00%); --tx:-70.1px; --ty:-54.3px; --tz:-155.0px; --rx:-2.91deg; --ry:-0.18deg; --rz:-6.49deg; --ss:1.043; --delay:0.132s; --dur:0.933s; --blur:0.00px; --final-opacity:0.946;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-04" style="--clip: polygon(17.03% 13.75%, 37.31% 13.07%, 32.66% 0.00%, 23.64% 0.00%, 13.14% 11.16%); --tx:-82.1px; --ty:-61.7px; --tz:-90.0px; --rx:-2.09deg; --ry:8.57deg; --rz:-10.66deg; --ss:0.948; --delay:0.028s; --dur:1.162s; --blur:0.00px; --final-opacity:0.984;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-05" style="--clip: polygon(63.42% 23.98%, 68.85% 10.29%, 53.06% 11.14%, 47.84% 14.02%, 58.52% 23.40%); --tx:6.4px; --ty:-27.0px; --tz:-155.0px; --rx:-4.49deg; --ry:-9.65deg; --rz:-6.77deg; --ss:0.936; --delay:0.099s; --dur:1.161s; --blur:0.00px; --final-opacity:0.916;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-06" style="--clip: polygon(63.42% 23.98%, 65.48% 24.75%, 78.18% 24.91%, 83.44% 12.92%, 80.96% 11.25%, 69.23% 10.16%, 68.85% 10.29%); --tx:118.2px; --ty:-47.9px; --tz:-155.0px; --rx:-6.88deg; --ry:-4.09deg; --rz:4.99deg; --ss:0.975; --delay:0.105s; --dur:1.025s; --blur:0.00px; --final-opacity:0.942;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-07" style="--clip: polygon(16.37% 23.97%, 17.03% 13.75%, 13.14% 11.16%, 0.00% 10.14%, 0.00% 25.79%); --tx:-156.0px; --ty:-62.0px; --tz:-90.0px; --rx:1.29deg; --ry:-0.80deg; --rz:10.00deg; --ss:0.995; --delay:0.114s; --dur:1.172s; --blur:0.00px; --final-opacity:0.915;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-08" style="--clip: polygon(18.78% 24.90%, 31.39% 25.15%, 33.82% 24.52%, 39.72% 14.20%, 37.31% 13.07%, 17.03% 13.75%, 16.37% 23.97%); --tx:-85.6px; --ty:-48.2px; --tz:-40.0px; --rx:-6.19deg; --ry:-6.91deg; --rz:8.71deg; --ss:1.036; --delay:0.001s; --dur:1.071s; --blur:0.00px; --final-opacity:0.934;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-09" style="--clip: polygon(81.08% 26.42%, 100.00% 22.95%, 100.00% 14.05%, 83.44% 12.92%, 78.18% 24.91%); --tx:167.1px; --ty:-14.0px; --tz:185.0px; --rx:-6.74deg; --ry:0.37deg; --rz:8.40deg; --ss:0.940; --delay:0.094s; --dur:0.910s; --blur:0.35px; --final-opacity:0.972;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-10" style="--clip: polygon(33.82% 24.52%, 46.35% 27.88%, 58.52% 23.40%, 47.84% 14.02%, 39.72% 14.20%); --tx:-72.4px; --ty:-20.8px; --tz:25.0px; --rx:3.76deg; --ry:-0.22deg; --rz:-4.26deg; --ss:1.046; --delay:0.089s; --dur:0.964s; --blur:0.00px; --final-opacity:0.951;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-11" style="--clip: polygon(0.00% 25.79%, 0.00% 35.38%, 17.19% 36.70%, 18.62% 36.11%, 18.78% 24.90%, 16.37% 23.97%); --tx:-148.0px; --ty:-23.9px; --tz:-40.0px; --rx:5.91deg; --ry:-2.83deg; --rz:-5.23deg; --ss:1.023; --delay:0.021s; --dur:0.973s; --blur:0.00px; --final-opacity:0.917;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-12" style="--clip: polygon(49.81% 37.85%, 61.90% 35.79%, 65.48% 24.75%, 63.42% 23.98%, 58.52% 23.40%, 46.35% 27.88%, 47.49% 37.28%); --tx:88.3px; --ty:-3.2px; --tz:-90.0px; --rx:5.62deg; --ry:3.76deg; --rz:-1.22deg; --ss:1.039; --delay:0.118s; --dur:0.980s; --blur:0.00px; --final-opacity:0.975;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-13" style="--clip: polygon(81.08% 26.42%, 86.08% 36.75%, 86.89% 37.04%, 100.00% 37.85%, 100.00% 22.95%); --tx:138.5px; --ty:-36.3px; --tz:-220.0px; --rx:5.64deg; --ry:-8.21deg; --rz:14.20deg; --ss:0.963; --delay:0.160s; --dur:1.118s; --blur:0.00px; --final-opacity:0.905;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-14" style="--clip: polygon(18.62% 36.11%, 32.38% 37.24%, 31.39% 25.15%, 18.78% 24.90%); --tx:-84.3px; --ty:-45.3px; --tz:-220.0px; --rx:5.45deg; --ry:7.49deg; --rz:3.09deg; --ss:0.973; --delay:0.011s; --dur:1.019s; --blur:0.00px; --final-opacity:0.976;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-15" style="--clip: polygon(61.90% 35.79%, 72.28% 38.89%, 86.08% 36.75%, 81.08% 26.42%, 78.18% 24.91%, 65.48% 24.75%); --tx:105.6px; --ty:-16.8px; --tz:130.0px; --rx:-2.96deg; --ry:-5.99deg; --rz:-10.18deg; --ss:0.984; --delay:0.063s; --dur:1.081s; --blur:0.35px; --final-opacity:0.977;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-16" style="--clip: polygon(36.59% 39.10%, 47.49% 37.28%, 46.35% 27.88%, 33.82% 24.52%, 31.39% 25.15%, 32.38% 37.24%); --tx:-66.0px; --ty:-23.2px; --tz:185.0px; --rx:6.34deg; --ry:-2.82deg; --rz:-2.37deg; --ss:1.045; --delay:0.121s; --dur:0.843s; --blur:0.00px; --final-opacity:0.977;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-17" style="--clip: polygon(15.14% 47.69%, 17.19% 36.70%, 0.00% 35.38%, 0.00% 47.83%); --tx:-151.8px; --ty:19.3px; --tz:185.0px; --rx:4.22deg; --ry:4.36deg; --rz:9.05deg; --ss:0.936; --delay:0.106s; --dur:0.822s; --blur:0.00px; --final-opacity:0.979;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-18" style="--clip: polygon(56.34% 48.62%, 62.93% 49.74%, 66.13% 48.46%, 72.28% 38.89%, 61.90% 35.79%, 49.81% 37.85%); --tx:0.1px; --ty:-29.5px; --tz:185.0px; --rx:-3.42deg; --ry:9.53deg; --rz:1.83deg; --ss:0.989; --delay:0.031s; --dur:1.051s; --blur:0.60px; --final-opacity:0.966;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-19" style="--clip: polygon(19.58% 49.23%, 31.52% 48.40%, 36.59% 39.10%, 32.38% 37.24%, 18.62% 36.11%, 17.19% 36.70%, 15.14% 47.69%); --tx:-107.2px; --ty:-24.2px; --tz:-155.0px; --rx:0.37deg; --ry:1.13deg; --rz:7.33deg; --ss:0.989; --delay:0.121s; --dur:1.140s; --blur:0.00px; --final-opacity:0.938;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-20" style="--clip: polygon(86.89% 37.04%, 86.08% 36.75%, 72.28% 38.89%, 66.13% 48.46%, 83.24% 49.43%); --tx:75.2px; --ty:21.8px; --tz:-40.0px; --rx:3.70deg; --ry:-8.63deg; --rz:14.02deg; --ss:1.058; --delay:0.060s; --dur:1.025s; --blur:0.00px; --final-opacity:0.979;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-21" style="--clip: polygon(83.24% 49.43%, 84.51% 50.44%, 100.00% 49.60%, 100.00% 37.85%, 86.89% 37.04%); --tx:133.1px; --ty:-23.1px; --tz:70.0px; --rx:-0.11deg; --ry:-3.70deg; --rz:-4.91deg; --ss:0.992; --delay:0.152s; --dur:0.880s; --blur:0.00px; --final-opacity:0.909;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-22" style="--clip: polygon(34.51% 49.98%, 45.73% 51.70%, 56.34% 48.62%, 49.81% 37.85%, 47.49% 37.28%, 36.59% 39.10%, 31.52% 48.40%); --tx:4.4px; --ty:-37.7px; --tz:25.0px; --rx:-7.27deg; --ry:2.24deg; --rz:0.04deg; --ss:1.032; --delay:0.102s; --dur:1.059s; --blur:0.00px; --final-opacity:0.926;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-23" style="--clip: polygon(16.83% 61.24%, 19.58% 49.23%, 15.14% 47.69%, 0.00% 47.83%, 0.00% 61.33%); --tx:-149.1px; --ty:23.1px; --tz:70.0px; --rx:7.53deg; --ry:-0.55deg; --rz:7.30deg; --ss:0.957; --delay:0.175s; --dur:0.982s; --blur:0.00px; --final-opacity:0.973;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-24" style="--clip: polygon(67.43% 60.25%, 68.76% 60.77%, 83.48% 60.84%, 84.51% 50.44%, 83.24% 49.43%, 66.13% 48.46%, 62.93% 49.74%); --tx:68.2px; --ty:32.3px; --tz:70.0px; --rx:-5.08deg; --ry:-7.59deg; --rz:-1.39deg; --ss:0.922; --delay:0.107s; --dur:0.931s; --blur:0.00px; --final-opacity:0.967;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-25" style="--clip: polygon(48.52% 62.41%, 67.43% 60.25%, 62.93% 49.74%, 56.34% 48.62%, 45.73% 51.70%, 48.08% 62.18%); --tx:39.4px; --ty:27.2px; --tz:-220.0px; --rx:1.58deg; --ry:-4.33deg; --rz:-9.99deg; --ss:0.983; --delay:0.148s; --dur:1.134s; --blur:0.00px; --final-opacity:0.942;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-26" style="--clip: polygon(84.51% 50.44%, 83.48% 60.84%, 84.42% 61.20%, 100.00% 61.40%, 100.00% 49.60%); --tx:170.9px; --ty:11.8px; --tz:130.0px; --rx:-1.52deg; --ry:-8.62deg; --rz:-4.22deg; --ss:1.055; --delay:0.149s; --dur:1.094s; --blur:0.35px; --final-opacity:0.929;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-27" style="--clip: polygon(22.32% 63.87%, 24.24% 64.10%, 31.93% 61.48%, 34.51% 49.98%, 31.52% 48.40%, 19.58% 49.23%, 16.83% 61.24%); --tx:-103.5px; --ty:26.2px; --tz:130.0px; --rx:1.04deg; --ry:-9.14deg; --rz:8.84deg; --ss:1.036; --delay:0.141s; --dur:0.861s; --blur:0.00px; --final-opacity:0.951;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-28" style="--clip: polygon(34.51% 49.98%, 31.93% 61.48%, 48.08% 62.18%, 45.73% 51.70%); --tx:-31.1px; --ty:39.9px; --tz:-90.0px; --rx:1.13deg; --ry:-5.05deg; --rz:3.89deg; --ss:0.975; --delay:0.099s; --dur:1.099s; --blur:0.00px; --final-opacity:0.934;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-29" style="--clip: polygon(10.67% 73.77%, 22.32% 63.87%, 16.83% 61.24%, 0.00% 61.33%, 0.00% 72.86%); --tx:-158.1px; --ty:12.8px; --tz:185.0px; --rx:7.62deg; --ry:-6.62deg; --rz:-2.72deg; --ss:1.007; --delay:0.116s; --dur:1.112s; --blur:0.35px; --final-opacity:0.921;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-30" style="--clip: polygon(48.52% 62.41%, 47.64% 72.51%, 63.80% 74.27%, 65.26% 73.56%, 68.76% 60.77%, 67.43% 60.25%); --tx:-10.6px; --ty:50.2px; --tz:130.0px; --rx:-3.30deg; --ry:-7.60deg; --rz:-7.33deg; --ss:1.017; --delay:0.114s; --dur:0.986s; --blur:0.00px; --final-opacity:0.987;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-31" style="--clip: polygon(65.26% 73.56%, 83.42% 73.39%, 84.42% 61.20%, 83.48% 60.84%, 68.76% 60.77%); --tx:132.4px; --ty:5.8px; --tz:-155.0px; --rx:-5.67deg; --ry:9.33deg; --rz:6.40deg; --ss:0.972; --delay:0.017s; --dur:1.006s; --blur:0.00px; --final-opacity:0.933;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-32" style="--clip: polygon(24.24% 64.10%, 34.34% 74.17%, 38.85% 75.31%, 40.88% 75.16%, 47.64% 72.51%, 48.52% 62.41%, 48.08% 62.18%, 31.93% 61.48%); --tx:-24.9px; --ty:34.4px; --tz:-155.0px; --rx:4.58deg; --ry:-2.63deg; --rz:11.15deg; --ss:0.991; --delay:0.090s; --dur:1.074s; --blur:0.00px; --final-opacity:0.961;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-33" style="--clip: polygon(17.11% 77.80%, 34.34% 74.17%, 24.24% 64.10%, 22.32% 63.87%, 10.67% 73.77%); --tx:-95.5px; --ty:20.0px; --tz:185.0px; --rx:1.19deg; --ry:4.33deg; --rz:-12.23deg; --ss:1.030; --delay:0.070s; --dur:1.061s; --blur:0.35px; --final-opacity:0.998;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-34" style="--clip: polygon(63.80% 74.27%, 66.24% 85.89%, 81.68% 86.48%, 82.11% 86.26%, 86.38% 75.11%, 83.42% 73.39%, 65.26% 73.56%); --tx:129.4px; --ty:65.5px; --tz:-220.0px; --rx:3.87deg; --ry:0.02deg; --rz:1.42deg; --ss:0.926; --delay:0.097s; --dur:1.174s; --blur:0.00px; --final-opacity:0.938;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-35" style="--clip: polygon(40.88% 75.16%, 54.42% 88.00%, 65.57% 86.19%, 66.24% 85.89%, 63.80% 74.27%, 47.64% 72.51%); --tx:64.0px; --ty:17.4px; --tz:130.0px; --rx:-2.58deg; --ry:5.76deg; --rz:-5.15deg; --ss:0.991; --delay:0.112s; --dur:1.138s; --blur:0.00px; --final-opacity:0.902;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-36" style="--clip: polygon(17.27% 86.60%, 32.26% 85.46%, 38.85% 75.31%, 34.34% 74.17%, 17.11% 77.80%, 15.43% 85.53%); --tx:-46.8px; --ty:32.9px; --tz:70.0px; --rx:2.02deg; --ry:4.59deg; --rz:9.08deg; --ss:0.931; --delay:0.019s; --dur:1.095s; --blur:0.00px; --final-opacity:0.973;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-37" style="--clip: polygon(38.85% 75.31%, 32.26% 85.46%, 39.46% 89.79%, 53.09% 88.77%, 54.42% 88.00%, 40.88% 75.16%); --tx:-69.2px; --ty:45.4px; --tz:-40.0px; --rx:-2.33deg; --ry:0.38deg; --rz:14.69deg; --ss:0.944; --delay:0.077s; --dur:0.892s; --blur:0.00px; --final-opacity:0.928;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-38" style="--clip: polygon(19.06% 100.00%, 30.66% 100.00%, 39.46% 89.79%, 32.26% 85.46%, 17.27% 86.60%); --tx:-73.1px; --ty:83.6px; --tz:130.0px; --rx:0.14deg; --ry:-1.16deg; --rz:14.20deg; --ss:0.944; --delay:0.050s; --dur:0.928s; --blur:0.60px; --final-opacity:0.915;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-39" style="--clip: polygon(81.68% 86.48%, 66.24% 85.89%, 65.57% 86.19%, 69.12% 100.00%, 88.10% 100.00%); --tx:122.0px; --ty:34.9px; --tz:-220.0px; --rx:6.37deg; --ry:-8.25deg; --rz:4.39deg; --ss:0.946; --delay:0.156s; --dur:0.887s; --blur:0.00px; --final-opacity:0.964;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-40" style="--clip: polygon(65.57% 86.19%, 54.42% 88.00%, 53.09% 88.77%, 53.13% 100.00%, 69.12% 100.00%); --tx:54.0px; --ty:37.9px; --tz:185.0px; --rx:3.84deg; --ry:6.68deg; --rz:-12.76deg; --ss:1.055; --delay:0.006s; --dur:0.894s; --blur:0.35px; --final-opacity:0.915;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+                <div class="porcelain-shard shard-41" style="--clip: polygon(53.09% 88.77%, 39.46% 89.79%, 30.66% 100.00%, 53.13% 100.00%); --tx:51.9px; --ty:60.1px; --tz:25.0px; --rx:-1.39deg; --ry:-6.49deg; --rz:-0.83deg; --ss:1.019; --delay:0.019s; --dur:0.989s; --blur:0.00px; --final-opacity:0.910;"><img src="./assets/meiping.png" alt="" draggable="false"></div>
+              </div>
+            </div>
+          </div>
+          <div class="soft-shadow" aria-hidden="true"></div>
+        </button>
+      </div>
+
+      <div class="pattern-webgl" id="patternWebgl" aria-hidden="true"></div>
+      <div class="phase5-film" id="phase5Film" aria-hidden="true">
+        <img src="./assets/phase5_storyboard/frame-01.png" alt="" draggable="false" />
+        <img src="./assets/phase5_storyboard/frame-02.png" alt="" draggable="false" />
+        <img src="./assets/phase5_storyboard/frame-03.png" alt="" draggable="false" />
+        <img src="./assets/phase5_storyboard/frame-04.png" alt="" draggable="false" />
+        <img src="./assets/phase5_storyboard/frame-05.png" alt="" draggable="false" />
+      </div>
+      <div class="phase6-film" id="phase6Film" aria-hidden="true">
+        <img src="./assets/phase6_storyboard/frame-01.png" alt="" draggable="false" />
+        <img src="./assets/phase6_storyboard/frame-02.png" alt="" draggable="false" />
+        <img src="./assets/phase6_storyboard/frame-03.png" alt="" draggable="false" />
+        <img src="./assets/phase6_storyboard/frame-04.png" alt="" draggable="false" />
+        <img src="./assets/phase6_storyboard/frame-05.png" alt="" draggable="false" />
+      </div>
+      <div class="phase7-film" id="phase7Film" aria-hidden="true">
+        <img src="./assets/phase7_storyboard/frame-01.png" alt="" draggable="false" />
+        <img src="./assets/phase7_storyboard/frame-02.png" alt="" draggable="false" />
+        <img src="./assets/phase7_storyboard/frame-03.png" alt="" draggable="false" />
+        <img src="./assets/phase7_storyboard/frame-04.png" alt="" draggable="false" />
+        <img src="./assets/phase7_storyboard/frame-05.png" alt="" draggable="false" />
+      </div>
+      <div class="porcelain-target" id="porcelainTarget" aria-hidden="true"></div>
+
+      <div class="caption" aria-live="polite">
+        <div class="caption-mark"><span></span><i></i><span></span></div>
+        <h1 id="vesselName">梅瓶</h1>
+        <p id="vesselMeta">小口 · 丰肩 · 下腹收敛</p>
+      </div>
+
+      <div class="hint" id="hint">左右滑动切换 · 点击摔碎</div>
+      <div class="pager" aria-hidden="true">
+        <span class="pager-dot is-active"></span>
+        <span class="pager-dot"></span>
+        <span class="pager-dot"></span>
+        <span class="pager-dot"></span>
+        <span class="pager-dot"></span>
+      </div>
+    </section>
+  </main>
+
+  <script src="./bundle.js"></script>
+</body>
+</html>
