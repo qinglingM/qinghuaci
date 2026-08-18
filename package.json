@@ -6,6 +6,7 @@
   "scripts": {
     "extract:pine": "node scripts/extract-pine.mjs",
     "extract:patterns": "node scripts/extract-patterns.mjs",
+    "build:pink-landscape": "node scripts/remove-green.mjs assets/pink_landscape/vase-chroma.png assets/pink_landscape/vase.png && node scripts/build-pink-landscape.mjs",
     "build": "esbuild main.js --bundle --format=iife --platform=browser --target=es2020 --outfile=bundle.js --minify",
     "check": "node --check main.js && npm run build"
   },

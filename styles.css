@@ -227,6 +227,25 @@ button { font: inherit; }
   clip-path: polygon(12% 8%, 91% 0, 76% 70%, 38% 100%, 0 58%);
   transform: translate(-50%, -50%) scale(.4) rotate(0deg);
 }
+.collection[data-vessel="familleRose"] .micro-shard {
+  background:
+    radial-gradient(circle at 34% 30%, rgba(198,57,104,.92) 0 10%, transparent 11%),
+    linear-gradient(138deg, #f8d8e6 0 46%, #76cdb9 49% 56%, #fff4ed 60% 100%);
+  border-color: rgba(152,66,101,.34);
+}
+.collection[data-vessel="goldFlower"] .micro-shard {
+  background:
+    radial-gradient(circle at 34% 30%, rgba(223,181,55,.94) 0 10%, transparent 11%),
+    linear-gradient(138deg, #e3ad21 0 46%, #172d62 49% 58%, #fff6dc 62% 100%);
+  border-color: rgba(111,83,28,.38);
+}
+.collection[data-vessel="lotusBlack"] .micro-shard {
+  background:
+    radial-gradient(circle at 34% 30%, rgba(240,146,169,.94) 0 11%, transparent 12%),
+    linear-gradient(138deg, #080a09 0 45%, #3d7443 48% 58%, #fff1f3 62% 100%);
+  border-color: rgba(44,70,49,.56);
+  box-shadow: inset -2px -2px 5px rgba(255,255,255,.12), 0 4px 10px rgba(10,18,13,.2);
+}
 .shard-a { left: 72%; top: 29%; width: 14px; height: 22px; --x: 25px; --y: -10px; --r: 21deg; }
 .shard-b { left: 75%; top: 35%; width: 10px; height: 17px; --x: 33px; --y: 4px; --r: 46deg; }
 .shard-c { left: 68%; top: 42%; width: 9px; height: 14px; --x: 20px; --y: 18px; --r: -18deg; }
@@ -308,7 +327,7 @@ button { font: inherit; }
 .phase6-film,
 .phase7-film {
   position: absolute; inset: 0; z-index: 19; overflow: hidden; pointer-events: none; opacity: 0;
-  transition: opacity 240ms ease;
+  transition: none;
 }
 .phase5-film img,
 .phase6-film img,
@@ -317,11 +336,17 @@ button { font: inherit; }
   opacity: 0; transform-origin: 50% 50%; will-change: opacity, transform, filter;
   backface-visibility: hidden;
 }
-.collection[data-state="patternRelease"] .phase5-film { opacity: 1; }
-.collection[data-state="enterWorld"] .phase6-film { opacity: 1; }
-.collection[data-state="returnTrigger"] .phase7-film,
+.phase5-film,
+.phase6-film {
+  perspective: 1400px;
+  transform-style: preserve-3d;
+}
+.phase5-film img,
+.phase6-film img { transform-style: preserve-3d; }
 .collection[data-state="returnToPorcelain"] .phase7-film { opacity: 1; }
-.collection[data-state="returnToPorcelain"] .phase7-film { transition-duration: 1050ms; }
+.collection[data-state="returnToPorcelain"] .phase7-film {
+  transition: opacity 1350ms cubic-bezier(.18,.72,.22,1);
+}
 .collection:is([data-state="patternRelease"], [data-state="enterWorld"], [data-state="returnTrigger"], [data-state="returnToPorcelain"]) .caption { opacity: 0; }
 .collection:is([data-state="patternRelease"], [data-state="enterWorld"], [data-state="returnTrigger"], [data-state="returnToPorcelain"]) .hint { opacity: 0; }
 .app:has(.collection:is([data-state="patternRelease"], [data-state="enterWorld"], [data-state="returnTrigger"], [data-state="returnToPorcelain"])) > .brand { opacity: 0; }
@@ -338,8 +363,8 @@ button { font: inherit; }
 }
 .is-return-ready .porcelain-target { opacity: .78; transform: translate(-50%, -50%) translateY(-20px) scale(1); }
 .is-pattern-returning .shatter-layer { opacity: 0; transition: opacity 760ms ease; }
-.is-pattern-returning .vessel-image { opacity: 1; transition: opacity 280ms ease 820ms; }
-.is-pattern-returning .soft-shadow { opacity: .5; transition: opacity 700ms ease 500ms; }
+.is-pattern-returning .vessel-image { opacity: 1; transition: opacity 1350ms cubic-bezier(.18,.72,.22,1); }
+.is-pattern-returning .soft-shadow { opacity: .5; transition: opacity 1350ms cubic-bezier(.18,.72,.22,1); }
 .is-pattern-returning .porcelain-target { opacity: 0; transform: translate(-50%, -50%) scale(1.08); }
 
 /* Shards become visible while still occupying the exact source-pixel position,
@@ -501,10 +526,23 @@ button { font: inherit; }
   background: linear-gradient(180deg, #f6f4ef 0%, #f3f3ef 65%, #edf2f4 100%);
 }
 
-.collection[data-vessel="yuhuchun"] .vessel-artboard { transform: scaleX(.86); }
-.collection[data-vessel="tianqiu"] .vessel-artboard { transform: scaleX(1.08) scaleY(.92); }
+.collection[data-vessel="familleRose"] .vessel-artboard {
+  transform: scale(1.22);
+  transform-origin: 50% 52%;
+}
+.collection[data-vessel="goldFlower"] .vessel-artboard {
+  transform: scale(1.62);
+  transform-origin: 50% 52%;
+}
 .collection[data-vessel="moonflask"] .vessel-artboard { transform: scaleX(1.14) scaleY(.9); }
-.collection[data-vessel="garlic"] .vessel-artboard { transform: scaleX(.9) scaleY(1.02); }
+.collection[data-vessel="pinkLandscape"] .vessel-artboard {
+  transform: scale(.78);
+  transform-origin: 50% 52%;
+}
+.collection[data-vessel="pinkLandscape"] .crack-svg {
+  transform: scale(.84, .92);
+  transform-origin: 50% 52%;
+}
 
 @media (max-width: 900px) {
   .is-journey .vessel-hit { width: min(82vw, 440px); height: min(68vh, 620px); }
@@ -519,4 +557,10 @@ button { font: inherit; }
 .collection.is-pattern-returning .vessel-image {
   opacity: 1;
   transition: opacity 280ms ease 820ms;
+}
+.collection[data-vessel="goldFlower"].is-pattern-returning .vessel-image {
+  transition: opacity 600ms cubic-bezier(.22,.72,.24,1) 520ms;
+}
+.collection[data-vessel="pinkLandscape"].is-pattern-returning .vessel-image {
+  transition: opacity 720ms cubic-bezier(.22,.72,.24,1) 460ms;
 }
