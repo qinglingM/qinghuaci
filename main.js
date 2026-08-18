@@ -93,11 +93,11 @@ const pinkLandscapeJourneyCopy = [
   { at: .58, id: '6-1', text: '园林纹样开始组成空间' },
   { at: .675, id: '6-2', text: '穿过亭台 · 进入山水深处' },
   { at: .77, id: '6-5', text: '瓷碎，园境生。' },
-  { at: .81, id: '7-1', text: '远处出现空白盖罐' },
-  { at: .85, id: '7-2', text: '远山率先归瓷' },
-  { at: .89, id: '7-3', text: '亭台向罐腹收拢' },
-  { at: .94, id: '7-4', text: '胭脂纹样重新对位' },
-  { at: .98, id: '7-5', text: '园林归瓷' }
+  { at: .79, id: '7-1', text: '空白瓷身在园境中显形' },
+  { at: .845, id: '7-2', text: '远山与水纹先归瓷' },
+  { at: .90, id: '7-3', text: '亭台园墙沿瓷身落位' },
+  { at: .955, id: '7-4', text: '外景渐隐 · 瓶纹渐成' },
+  { at: .992, id: '7-5', text: '园林归瓷' }
 ]
 
 const vesselVisuals = {
@@ -143,7 +143,7 @@ const vesselVisuals = {
     patternAssets: ['./assets/pink_landscape/pattern_layers/lid-pavilion.png', './assets/pink_landscape/pattern_layers/left-garden.png', './assets/pink_landscape/pattern_layers/center-pavilions.png', './assets/pink_landscape/pattern_layers/right-rockery.png', './assets/pink_landscape/pattern_layers/lower-mountains.png', './assets/pink_landscape/pattern_layers/lower-border.png'],
     phase5: ['./assets/pink_landscape/storyboard/phase5/frame-01.png', './assets/pink_landscape/storyboard/phase5/frame-02.png', './assets/pink_landscape/storyboard/phase5/frame-03.png', './assets/pink_landscape/storyboard/phase5/frame-04.png', './assets/pink_landscape/storyboard/phase5/frame-05.png'],
     phase6: ['./assets/pink_landscape/storyboard/phase6/frame-01.png', './assets/pink_landscape/storyboard/phase6/frame-02.png', './assets/pink_landscape/storyboard/phase6/frame-03.png', './assets/pink_landscape/storyboard/phase6/frame-04.png', './assets/pink_landscape/storyboard/phase6/frame-05.png'],
-    phase7: ['./assets/pink_landscape/storyboard/phase7/frame-01.png', './assets/pink_landscape/storyboard/phase7/frame-02.png', './assets/pink_landscape/storyboard/phase7/frame-03.png', './assets/pink_landscape/storyboard/phase7/frame-04.png', './assets/pink_landscape/storyboard/phase7/frame-05.png'],
+    phase7: ['./assets/pink_landscape/storyboard/phase7-return-v2/frame-01.png', './assets/pink_landscape/storyboard/phase7-return-v2/frame-02.png', './assets/pink_landscape/storyboard/phase7-return-v2/frame-03.png', './assets/pink_landscape/storyboard/phase7-return-v2/frame-04.png', './assets/pink_landscape/storyboard/phase7-return-v2/frame-05.png'],
     copy: pinkLandscapeJourneyCopy
   }
 }
@@ -560,14 +560,17 @@ function beginPatternReturn() {
   if (vessels[index].id === 'goldFlower') {
     gsap.to(phase7Film, { scale: .985, duration: .9, ease: 'none', overwrite: true })
   }
+  const isPinkLandscape = vessels[index].id === 'pinkLandscape'
+  const finalHold = isPinkLandscape ? 1700 : 900
+  const galleryDelay = isPinkLandscape ? 1900 : 1380
   exitTimer = window.setTimeout(() => {
     if (vessels[index].id === 'goldFlower') {
       gsap.to(phase7Film, { opacity: 0, duration: .55, ease: 'power3.out', overwrite: true })
     } else {
       phase7Film.style.opacity = '0'
     }
-    window.setTimeout(resetExperience, 1380)
-  }, 900)
+    window.setTimeout(resetExperience, galleryDelay)
+  }, finalHold)
 }
 
 function resetExperience() {
@@ -984,7 +987,7 @@ function raf() {
     renderFilmVisibility(p)
     // Do not hand off while frame 7-5 is still resolving. Hold the completed
     // porcelain image at full opacity before the final return-to-gallery fade.
-    if (journey.target > .995 && journey.current > .992) beginPatternReturn()
+    if (journey.target > .998 && journey.current > .996) beginPatternReturn()
   } else if (!dragging && !switchLock) {
     const intensity = state === STATES.COLLECTION ? 1 : (state === STATES.CRACK ? .22 : 0)
     const tx = currentPX * 9 * intensity
